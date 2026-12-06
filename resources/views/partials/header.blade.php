@@ -7,7 +7,7 @@
             <a href="{{ route('home') }}"
                class="flex items-center focus:outline-none focus:ring-2 focus:ring-[#3156A3]">
                 <img
-                    src="https://lh3.googleusercontent.com/aida/ALJJyrD6KQ01naSC5etn47Crw1WWkdii7xmDXJo4VsGq3nCaAl-UIcFW_YgY9kDyAQTMqGvngmOy0_lbWZ2ccgrX2xpxll-apTaV-EcnlWgzIaGGRygvj_1olEcyjo7Oz3Xq_OiFrc88lnwxlicUvvNJXvWSY24wDeX16l47U5e086tGjetYCjqYf24zpMJElOEIFtEtgbqeUTbkTFsryMmikgxCWG6nBg7Zwvdg0uZK3Pna3Q"
+                    src="{{ asset('assets/image/logo.png') }}"
                     alt="Maximize Business Marketing"
                     class="h-9 md:h-10 w-auto object-contain">
             </a>

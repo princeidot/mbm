@@ -3,7 +3,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-8">
             <div class="flex flex-col gap-space-sm">
                 <a href="{{ route('home') }}" data-path="home" class="inline-flex items-center focus:outline-none">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMoBSBiT3_BcJsWHAH5Uh7bBdlfCunu0CagtvpjmRFKpOcVVQYBQPtfg0TNlp8ABn_bpWcplDCcz_NsMuHxTCxI3sj_pFwayGLQa3lM7b2aqmmVP2T8mHLIaeVkWC6c5UpX9e1gOeZ331623afMdR2y473HQCwLNYMgGP30tPpU4nj6uhv5H_aI6wdfwzGhow6f4K7DaoneLpVqx7zPwmALKRHJYJ67e9ehiUNtGXL" alt="Maximize Business Marketing" class="h-9 md:h-10 w-auto object-contain">
+                    <img src="{{ asset('assets/image/logo.png') }}" alt="Maximize Business Marketing" class="h-9 md:h-10 w-auto object-contain">
                 </a>
                 <p class="font-body-md text-body-md text-on-primary-container max-w-sm mt-2">Enterprise channel and partner marketing advisory helping enterprise vendors and distributors build more effective routes to market.</p>
             </div>

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Maximize Business Marketing | Enterprise Partner &amp; Channel Advisory')
+@section('title', 'Maximize Business Marketing | Enterprise Partner & Channel Advisory')
 
 @section('content')
 
