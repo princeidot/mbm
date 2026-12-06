@@ -435,6 +435,9 @@
         select {
             color: #10263F !important;
         }
+        .text-white{
+                    color:white!important;
+                }
     </style>
     @stack('styles')
 </head>
