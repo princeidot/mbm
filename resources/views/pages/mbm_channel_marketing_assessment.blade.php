@@ -21,8 +21,7 @@
               CHANNEL MARKETING ASSESSMENT
             </span>
 </div>
-<h1 class="font-display-xl text-display-xl-mobile lg:text-display-xl text-[#F7F4EE] font-bold tracking-tight">
-            How Effective Is Your Channel Marketing, Really?
+<h1 class="font-display-xl text-display-xl-mobile lg:text-display-xl text-white font-bold tracking-tight">            How Effective Is Your Channel Marketing, Really?
           </h1>
 <p class="font-body-lg text-body-lg text-[#F7F4EE]/90 leading-relaxed max-w-2xl">
             You may have an established partner network, active marketing programs and significant investment in channel development. But how confidently can you say that your partners are equipped, engaged and generating meaningful market opportunities? Our Channel Marketing Assessment helps you reflect on the essential components of an effective channel marketing program and identify where a closer look may be worthwhile.

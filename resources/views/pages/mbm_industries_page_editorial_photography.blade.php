@@ -361,26 +361,26 @@
           
           <!-- Left Column: Executive Value Proposition -->
           <div class="lg:col-span-6">
-            <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border border-white/15 rounded text-xs font-bold tracking-wider text-champagne uppercase mb-6 font-display">
+            <div style="color:#10263F" class="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border border-white/15 rounded text-xs font-bold tracking-wider text-champagne uppercase mb-6 font-display">
               Strategic Advisory
             </div>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.15] mb-6 font-display text-white">
+            <h2 style="color:#10263F!important" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.15] mb-6 font-display text-white">
               Your Industry Is Complex. Your Channel Marketing Shouldn't Be.
             </h2>
-            <p class="text-lg lg:text-xl text-[#CBD5E1] leading-relaxed mb-8">
+            <p style="color:#10263F" class="text-lg lg:text-xl text-[#CBD5E1] leading-relaxed mb-8">
               Let's explore how stronger partner readiness, coordinated marketing and focused demand generation can support your commercial priorities.
             </p>
             
             <div class="space-y-4 border-t border-white/15 pt-6 text-sm text-[#94A3B8]">
               <div class="flex items-center gap-3">
                 <div class="w-2 h-2 rounded-full bg-champagne"></div>
-                <span>Initial conversation tailored to your specific ecosystem, partner tiers, and market realities.</span>
+                <span style="color:#10263F">Initial conversation tailored to your specific ecosystem, partner tiers, and market realities.</span>
               </div>
               <div class="flex items-center gap-3">
                 <div class="w-2 h-2 rounded-full bg-champagne"></div>
-                <span>Direct consultation on strategic bottlenecks, enablement gaps, and go-to-market execution.</span>
+                <span style="color:#10263F">Direct consultation on strategic bottlenecks, enablement gaps, and go-to-market execution.</span>
               </div>
-            <div class="pt-2 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#CBD5E1]"><a href="/channel-growth-consultation/" class="text-champagne hover:underline inline-flex items-center gap-1.5">Learn more about our Channel Growth Consultation →</a><a href="/channel-marketing-assessment/" class="text-[#CBD5E1] hover:text-white hover:underline inline-flex items-center gap-1.5">Explore our Channel Marketing Assessment →</a></div></div>
+            <div class="pt-2 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#CBD5E1]"><a href="/channel-growth-consultation/" class="text-champagne hover:underline inline-flex items-center gap-1.5" style="color:#10263F">Learn more about our Channel Growth Consultation →</a><a style="color:#10263F" href="/channel-marketing-assessment/" class="text-[#CBD5E1] hover:text-white hover:underline inline-flex items-center gap-1.5">Explore our Channel Marketing Assessment →</a></div></div>
           </div>
 
           <!-- Right Column: Standardized Consultation Form -->

@@ -138,7 +138,7 @@
         <div class="about-container py-16 lg:py-20">
             <div class="max-w-3xl mb-10">
                 <p class="about-eyebrow mb-4">Our work in practice</p>
-                <h2 class="about-heading about-section-heading font-bold mb-5">Real Commercial Challenges. Focused Marketing Interventions.</h2>
+                <h2 class="about-heading about-section-heading font-bold mb-5 text-white">Real Commercial Challenges. Focused Marketing Interventions.</h2>
                 <p class="text-[15px]">Our work focuses on identifying where market execution breaks down and building practical marketing programs around those gaps.</p>
             </div>
 

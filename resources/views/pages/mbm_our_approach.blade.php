@@ -184,7 +184,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
                 <div class="lg:col-span-5">
                     <p class="approach-eyebrow mb-4">How we collaborate</p>
-                    <h2 class="approach-section-heading font-bold mb-6">Working With Your Teams, Not Around Them.</h2>
+                    <h2 class="approach-section-heading font-bold mb-6 text-white">Working With Your Teams, Not Around Them.</h2>
                     <div class="space-y-4 text-[15px] leading-7">
                         <p>Effective channel marketing requires alignment between the vendor, distributor and partner ecosystem.</p>
                         <p>We work alongside channel marketing, partner management, sales and product teams to connect commercial priorities with practical marketing execution.</p>
@@ -203,7 +203,7 @@
                         ] as $item)
                         <div class="bg-[#1b3653] border border-white/10 rounded-[6px] p-5">
                             <span class="material-symbols-outlined text-[#c7a46a] mb-3">{{ $item[0] }}</span>
-                            <h3 class="text-[15px] font-bold mb-2">{{ $item[1] }}</h3>
+                            <h3 class="text-white text-[15px] font-bold mb-2">{{ $item[1] }}</h3>
                             <p class="text-[13px] leading-5">{{ $item[2] }}</p>
                         </div>
                         @endforeach
@@ -295,14 +295,14 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-6">
                     <p class="approach-eyebrow mb-5">Strategic alignment</p>
-                    <h2 class="approach-section-heading font-bold mb-5">Let's Identify What's Holding Your Channel Back.</h2>
-                    <p class="text-[15px] leading-7 mb-5">Whether you're developing a new partner program, strengthening an existing ecosystem or improving the return on channel marketing investment, the starting point is understanding where the greatest opportunities lie.</p>
+                    <h2 class="approach-section-heading font-bold mb-5 text-white">Let's Identify What's Holding Your Channel Back.</h2>
+                    <p class="text-white text-[15px] leading-7 mb-5">Whether you're developing a new partner program, strengthening an existing ecosystem or improving the return on channel marketing investment, the starting point is understanding where the greatest opportunities lie.</p>
                     <p class="text-[16px] font-bold !text-[#c7a46a]">Talk to Max &amp; Mara about your channel priorities.</p>
                 </div>
                 <div class="lg:col-span-6">
                     <div class="bg-white text-[#263443] rounded-[6px] p-7">
                         <h3 class="text-[20px] font-bold text-[#10263f] mb-1">Book a Channel Growth Consultation</h3>
-                        <p class="text-[12px] text-[#73777d] mb-5">Direct access with MBM principal channel advisors.</p>
+                        <p class="text-[12px] text-[#73777d] mb-5" style="color:#454646">Direct access with MBM principal channel advisors.</p>
                         <form class="space-y-3" onsubmit="event.preventDefault();">
                             <div>
                                 <label class="block text-[11px] font-semibold mb-1" for="consult-name">Full Name</label>
